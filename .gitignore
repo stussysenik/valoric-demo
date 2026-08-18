@@ -1,0 +1,25 @@
+# If mix crashes during compilation
+erl_crash.dump
+
+# Built app artifacts
+/_build/
+/deps/
+/.elixir_ls/
+
+# SQLite database
+/priv/repo/*.db
+/priv/repo/*.db-shm
+/priv/repo/*.db-wal
+
+# Node modules (if any)
+/node_modules/
+
+# IDE
+/.idea/
+/.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
